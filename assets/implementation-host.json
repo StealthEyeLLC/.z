@@ -1,0 +1,59 @@
+{
+  "architecture": "x86_64",
+  "boot_available_bytes_observed": 680804352,
+  "certifies_dot_z": false,
+  "cpu_model": "Intel Core Processor (Haswell, no TSX)",
+  "current_drift": {
+    "marker_mtime_utc": "2026-08-01T21:58:37Z",
+    "marker_package": "dbus-broker",
+    "package_currently_installed": false,
+    "reboot_required": true,
+    "requires_reconciliation": true
+  },
+  "distribution": "Ubuntu 24.04.4 LTS",
+  "host_label": "vps-c9f04f5e",
+  "kernel": {
+    "fix_commit": "81ccda30b4e83d8f5cc4fd50503c44e3a33abfeb",
+    "kvm_module_sha256": "27c53953087080c7baf9119d62f2e61ef3a81f2faed12eb086359b5cf40580b8",
+    "kvm_srcversion": "403F1A311A13D8B84CC56BF",
+    "nested": true,
+    "package_version": "6.8.0-9001.1+zcve2026533591",
+    "patch_sha256": "84d5f450aaff799e1e7cf9392a137cb9afc9702baa3c6c5dbc9343e6d6c05c6c",
+    "release": "6.8.0-9001-generic",
+    "rollback_release": "6.8.0-136-generic",
+    "ubuntu_base_source": "linux 6.8.0-136.136"
+  },
+  "memory_kb": 11956740,
+  "observed_at_utc": "2026-08-02T08:52:17Z",
+  "provider_role": "OVH-hosted KVM VPS",
+  "root_available_bytes_observed": 87165034496,
+  "root_filesystem": "ext4",
+  "root_total_bytes": 102888095744,
+  "schema_version": 1,
+  "sensitive_fields_excluded": true,
+  "status": "candidate_requires_revalidation",
+  "swap_kb": 0,
+  "tuple": "z-impl-ovh-noble-amd64-k6.8.0-9001-januscape-v1",
+  "vcpus": 6,
+  "verified_predecessor_primitives": [
+    "kvm-api-12",
+    "vm-create",
+    "vcpu-create",
+    "af-vsock",
+    "vhost-vsock",
+    "tun-tap",
+    "scm-rights",
+    "openssh-fdpass",
+    "transient-systemd",
+    "loop",
+    "mount-namespace",
+    "landlock-abi-4",
+    "seccomp"
+  ],
+  "virtualization": {
+    "firmware": "SeaBIOS 1.16.3-debian-1.16.3-2~bpo12+1",
+    "platform": "OpenStack Nova",
+    "platform_version": "19.3.2",
+    "type": "kvm"
+  }
+}

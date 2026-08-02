@@ -1,0 +1,30 @@
+# Build outputs
+/target/
+/build/
+/dist/
+/out/
+*.tmp
+*.partial
+
+# Machine and runtime state
+*.raw
+*.qcow2
+*.img
+*.sock
+*.pid
+*.lock
+/machines/
+/state/
+/runtime/
+
+# Credentials
+*.key
+*.pem
+*.p12
+*.token
+.env
+
+# Editor and OS noise
+.DS_Store
+.vscode/
+.idea/

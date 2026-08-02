@@ -1,0 +1,49 @@
+{
+  "ambient_inputs_allowed": false,
+  "host_tuple": "z-impl-ovh-noble-amd64-k6.8.0-9001-januscape-v1",
+  "product_build_permitted": false,
+  "reusable_predecessor_inputs": {
+    "cloud_hypervisor_reference": {
+      "commit": "9ed824d6d08df3e96f7d5f50795d9449ac99f431",
+      "dot_z_build_unresolved": true,
+      "locked_as_reference": true,
+      "version": "53.0"
+    },
+    "debian_snapshot": {
+      "architecture": "amd64",
+      "component": "main",
+      "reuse_requires_digest_reverification": true,
+      "suite": "trixie",
+      "timestamp": "20260731T120000Z"
+    },
+    "firmware_reference": {
+      "commit": "1e1b96f1264a9c9532cbeb053c8c05885a7d2c78",
+      "dot_z_release_unresolved": true,
+      "locked_as_reference": true,
+      "name": "CLOUDHV.fd",
+      "tag": "ch-1e1b96f126"
+    },
+    "mmdebstrap": {
+      "certification_inherited": false,
+      "locked": true,
+      "version": "1.5.7-1+deb13u1"
+    },
+    "rust": {
+      "certification_inherited": false,
+      "locked": true,
+      "target": "x86_64-unknown-linux-gnu",
+      "version": "1.97.1"
+    }
+  },
+  "schema_version": 1,
+  "status": "partial-plan-lock",
+  "unresolved_required_locks": [
+    "cloud-hypervisor exact source/config/features/artifact digests including fw_cfg and ch-remote",
+    "systemd/systemd-ssh-proxy exact source or package and artifact digest",
+    "mkosi exact source/version/package closure",
+    "OpenSSH exact client/server versions and build identities",
+    "guest kernel and package closure",
+    "release signing and verification format/tooling",
+    "passt exact identity if net-user-v1 is enabled"
+  ]
+}
